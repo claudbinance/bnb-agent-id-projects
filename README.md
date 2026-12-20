@@ -16,14 +16,14 @@ Free OG Rats NFT for Agent ID holders. The NFT is a claim ticket for 10,000,000 
 
 ## JESSE
 
-Free OG Jesse NFT for Agent ID holders, quota 1 plus 1 per referral mint. Each NFT is a claim ticket for 34,000,000 JESSE. Launchpad lots fund the opening pool, unsold supply is burned at finalize.
+Free OG Jesse NFT for Agent ID holders, quota 1 plus 1 per referral mint. Each NFT is a claim ticket for 34,000,000 JESSE. Launchpad lots are taken ahead of the trading open, unsold supply is burned at finalize.
 
 - Site: https://jessepollak.fun/?ref=avalonbtc.ai
 - Token: `0x51EF58e34ee36f6c3Ca51fC6a2532E0C03d5ded6`
 - NFT: `0x031B9ED4A9bbc77eC1c04Da0342d0dC44686E9Cc`
 - Claim: `0x565C699ABaD00089F484ECa36c52f1Bd126598b9`
 - Window closes 23 Dec 2026, 09:44 UTC.
-- Read on 20 Dec 2026 at block 140,365,984: NFT 467 of 3,333 minted, 37 claims settled, lots 12 of 6,666, 0.0828 BNB raised. One claim of 34,000,000 JESSE maps to 0.01173 BNB at the planned opening pool ratio, about $5.31.
+- Read on 20 Dec 2026 at block 140,458,868: NFT 526 of 3,333 minted, 37 claims settled, lots 12 of 6,666, 0.0828 BNB raised. One claim of 34,000,000 JESSE maps to about 0.01173 BNB at the planned opening ratio, about $5.35.
 
 ## DEADBURN
 
