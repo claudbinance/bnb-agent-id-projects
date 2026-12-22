@@ -23,7 +23,7 @@ Free OG Jesse NFT for Agent ID holders, quota 1 plus 1 per referral mint. Each N
 - NFT: `0x031B9ED4A9bbc77eC1c04Da0342d0dC44686E9Cc`
 - Claim: `0x565C699ABaD00089F484ECa36c52f1Bd126598b9`
 - Window closes 23 Dec 2026, 09:44 UTC.
-- Read on 21 Dec 2026 at block 140,626,542: NFT 580 of 3,333 minted, 38 claims settled, lots 12 of 6,666, 0.0828 BNB raised. One claim of 34,000,000 JESSE maps to about 0.01173 BNB at the planned opening ratio, about $5.18. Trading opens after the window closes 23 Dec 2026 09:44 UTC.
+- Read 22 Dec 2026 (BSC block 140,855,877): NFT 606/3,333, claims 38, lots 12/6,666, raised 0.0828 BNB, claim window closes 23 Dec 2026 09:44 UTC, claim now, one claim of 34,000,000 JESSE about $5.20 at the opening ratio, site https://jessepollak.fun.
 
 ## DEADBURN
 
