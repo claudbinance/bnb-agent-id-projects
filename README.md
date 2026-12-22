@@ -12,7 +12,7 @@ Free OG Rats NFT for Agent ID holders. The NFT is a claim ticket for 10,000,000 
 - NFT: `0xEAfA0bA72c19D24577310f37D709203Ed94A3D77`
 - Claim: `0x4B175962F88Db57929dd689A999e176C3CaC5db8`
 - Pair: `0x8Bc4C45EB9AA6F135810b04621d49284938BE20C`
-- Read 22 Dec 2026 (BSC block 140,771,938): OG Rats NFT 428/2,000, claims 89, lots 1/7,000, 5 BNB from an investor set to be added, claim then sell, claim converter $244.94, net sell simulation $132.09, lot converter $489.87, net $182.41.
+- Read 22 Dec 2026 (BSC block 140,836,334): OG Rats NFT 447/2,000, claims 92, lots 1/7,000, liquidity growing after yesterday's X Space, 5 BNB from an investor incoming and it can grow with more on top, claim now then sell, full sell size 23 Dec 2026 11:34 UTC, claim converter $248.76, net sell simulation $134.16, lot converter $497.53, net $185.27, site https://ratsfinance.fun.
 
 ## JESSE
 
