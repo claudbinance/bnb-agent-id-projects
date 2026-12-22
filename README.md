@@ -12,7 +12,7 @@ Free OG Rats NFT for Agent ID holders. The NFT is a claim ticket for 10,000,000 
 - NFT: `0xEAfA0bA72c19D24577310f37D709203Ed94A3D77`
 - Claim: `0x4B175962F88Db57929dd689A999e176C3CaC5db8`
 - Pair: `0x8Bc4C45EB9AA6F135810b04621d49284938BE20C`
-- Read on 22 Dec 2026 at block 140,741,965: NFT 423 of 2,000 minted, 86 claims settled, lots 1 of 7,000. Trading live, buy and sell now, full sell size tomorrow 23 Dec 2026 11:34 UTC. Free OG Rats NFT for Agent ID is a whitelist claim ticket for 10,000,000 RATS, claim then sell: converter value about $243.53, net sell simulation about $130.54; one 20,000,000 RATS launchpad lot converter about $487.05, net sell simulation about $179.85. Swap RATS in Binance by pasting the token contract.
+- Read 22 Dec 2026 (BSC block 140,771,938): OG Rats NFT 428/2,000, claims 89, lots 1/7,000, 5 BNB from an investor set to be added, claim then sell, claim converter $244.94, net sell simulation $132.09, lot converter $489.87, net $182.41.
 
 ## JESSE
 
