@@ -53,7 +53,7 @@ Free Coinage Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,0
 - X: https://x.com/coinage_media
 - Token: `0x3091aD989B4B99d0D1F33304e6578Dd6Ff98Ba67`
 - NFT: `0x22696158Fd0Cf82CB83784764f64841CE81C87F2`
-- Read 23 Dec 2026 (BSC block 141,021,328): COINAGE live and trading, Coinage Pass 0/1,000, claims 0, lots 0/4,000, reserves 22,510,000 COINAGE / 0.1 BNB, claim 10,000,000 COINAGE per free Pass, claim converter $20.02, net sell simulation $13.64, launchpad closes 30 Dec 2026 11:50 UTC.
+- Read 23 Dec 2026 (BSC block 141,065,395):  COINAGE live and trading, Pass 135/1,000, claims 8, lots 3/4,000, reserves 15,737,195 / 0.199935 BNB, converter $57.19, net sell sim $34.49.
 
 ## Visualize Value (VV)
 
