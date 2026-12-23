@@ -37,12 +37,12 @@ Free Whitelist Deadburn NFT for Agent ID holders. Each NFT is a claim ticket for
 
 Free Stone NFT for Agent ID holders. Each NFT is a claim ticket for 10,000,000 ONYX. The pool opens after the window with 20B ONYX + 15 BNB, LP sent to the dead address, unclaimed supply burned.
 
-- Site: https://onyxstones.fun/?ref=avalonbtc.ai
+- Site: https://onyxstones.fun
 - Token: `0x70a1fc34Df0468451a48D8Be5C1EBc6A03929084`
 - NFT: `0xF3043BbF63Fe1b160A5f59b1888020A623Ec3e93`
 - Claim: `0xE77C8EB6D83187fbEcC23F9b41aA2C79C464510f`
 - Window closes 23 Dec 2026, 15:32 UTC.
-- Read on 20 Dec 2026 at block 140,411,324: Stone NFT 312 of 3,333 minted, 10 claims settled. One claim of 10,000,000 ONYX maps to 0.0075 BNB at the planned opening pool ratio of 20B ONYX + 15 BNB, about $3.38. Window closes 23 Dec 2026, 15:32 UTC.
+- Read on 23 Dec 2026 at BSC block 141,061,209: Stone NFT 477 of 3,333 minted, 46 claims settled, window closed 23 Dec 2026 15:32 UTC. Planned pool 20B ONYX + 15 BNB, planned only, no guarantee. Token 0x70a1fc34Df0468451a48D8Be5C1EBc6A03929084, NFT 0xF3043BbF63Fe1b160A5f59b1888020A623Ec3e93.
 
 ## COINAGE
 
