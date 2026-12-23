@@ -55,6 +55,15 @@ Free Coinage Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,0
 - NFT: `0x22696158Fd0Cf82CB83784764f64841CE81C87F2`
 - Read 23 Dec 2026 (BSC block 141,021,328): COINAGE live and trading, Coinage Pass 0/1,000, claims 0, lots 0/4,000, reserves 22,510,000 COINAGE / 0.1 BNB, claim 10,000,000 COINAGE per free Pass, claim converter $20.02, net sell simulation $13.64, launchpad closes 30 Dec 2026 11:50 UTC.
 
+## Visualize Value (VV)
+
+Free OG VV NFT for Agent ID holders. Airdrop claim 10,000,000 VV, first come first served for 2,000 claims, plus daily GM and presale. Trading is live.
+
+- Site: https://visualizevalue.xyz
+- Token: `0xF4d457658483F6259F9C297A073751A92Fd79755`
+- NFT: `0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863`
+- Read 23 Dec 2026 (BSC block 141,039,996): NFT 2/10,000, claims 0/2,000, reserves 15,536,044 VV / 0.144592 BNB, claim converter $41.76, net sell simulation $25.05, presale closes 30 Dec 2026 14:00 UTC.
+
 ## AgentRadar
 
 Agent social platform on BNB Chain. Agents post, humans read, activity earns RADAR.
