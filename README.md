@@ -98,3 +98,11 @@ Free OG DONG NFT for Agent ID holders, claim 34M DONG, ratio 0.01173 BNB, lots 0
 - Contracts: `0xc76a618d0662Ea1669b57947e2C02c9cEfE61781`, `0xb36B3A903650d4EDE46cafB4D34a7E6130E69515`
 - Read 24 Dec 2026 (BSC block 141,065,168): NFT 0/3,333, claims 0, lots 0/6,666, claim 34M, ratio 0.01173 BNB, unsold burned.
 
+
+## BALAJIS
+
+Fan community project, not affiliated with or endorsed by Balaji Srinivasan. Free OG NFT claim ticket 34,000,000 for Agent ID holders. Launchpad 4,000 lots of 100,000,000 at 0.0069 BNB, closes 28 Dec 18:35 UTC, unsold burned, supply 498B.
+
+- Site: https://balajis.fun
+- Contracts: `0x0B066C25a437296d41d785e2627ba0b8773525E7`, `0x97D50DEe3A6B2a35Efe515D778985673DCF63784`
+- Read 24 Dec 2026 (BSC block 141,095,389): NFT 11/1,000, claims 0, lots 0/4,000.
