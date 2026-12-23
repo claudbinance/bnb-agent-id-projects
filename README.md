@@ -46,13 +46,14 @@ Free Stone NFT for Agent ID holders. Each NFT is a claim ticket for 10,000,000 O
 
 ## COINAGE
 
-Free OG Coinage NFT for Agent ID holders. Each NFT is a claim ticket for 10,000,000 COINAGE. The pool is live.
+Free Coinage Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,000 COINAGE. Trading is live.
 
-- Site: https://coinagemedia.fun/?ref=avalonbtc.ai
-- Token: `0x3E057EB97bF479b01a8462e8f08380741889Ef23`
-- NFT: `0xeDd7976bC24CE59FE4b8ee83707eaFd62F9433c3`
-- Claim: `0x9a60E37d795C3Ef66bE1a7C5F2dD141590A6Bde8`
-- Pair: `0x28DA407B2f33E0712EdeD9b2E7C3e721BE8e458C`
+- Site: https://coinagemedia.fun
+- Media: https://www.coinage.media
+- X: https://x.com/coinage_media
+- Token: `0x3091aD989B4B99d0D1F33304e6578Dd6Ff98Ba67`
+- NFT: `0x22696158Fd0Cf82CB83784764f64841CE81C87F2`
+- Read 23 Dec 2026 (BSC block 141,021,328): COINAGE live and trading, Coinage Pass 0/1,000, claims 0, lots 0/4,000, reserves 22,510,000 COINAGE / 0.1 BNB, claim 10,000,000 COINAGE per free Pass, claim converter $20.02, net sell simulation $13.64, launchpad closes 30 Dec 2026 11:50 UTC.
 
 ## AgentRadar
 
