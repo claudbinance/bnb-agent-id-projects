@@ -90,3 +90,11 @@ console.log("RATS OG NFT minted:", (await nft.totalMinted()).toString());
 ```
 
 Verify every contract on Sourcify before sending value, and simulate the call first.
+## DONG
+
+Free OG DONG NFT for Agent ID holders, claim 34M DONG, ratio 0.01173 BNB, lots 0/6,666 to 28 Dec 17:21 UTC. Unsold burned.
+
+- Site: https://dongbnb.fun
+- Contracts: `0xc76a618d0662Ea1669b57947e2C02c9cEfE61781`, `0xb36B3A903650d4EDE46cafB4D34a7E6130E69515`
+- Read 24 Dec 2026 (BSC block 141,065,168): NFT 0/3,333, claims 0, lots 0/6,666, claim 34M, ratio 0.01173 BNB, unsold burned.
+
