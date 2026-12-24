@@ -64,6 +64,16 @@ Free OG VV NFT for Agent ID holders. Airdrop claim 10,000,000 VV, first come fir
 - NFT: `0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863`
 - Read 23 Dec 2026 (BSC block 141,039,996): NFT 2/10,000, claims 0/2,000, reserves 15,536,044 VV / 0.144592 BNB, claim converter $41.76, net sell simulation $25.05, presale closes 30 Dec 2026 14:00 UTC.
 
+## TRIFORGE
+
+Free Triforge Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,000 TRIFORGE. Trading is live.
+
+- Site: https://triforge.fun
+- X: https://x.com/TriForgeAgent
+- Token: `0x711a0AbC60bb9483C3B52115455e4b8a5BAb99fB`
+- NFT: `0xf77FB150caffe44ad402e293a8d5635711049f69`
+- Read 24 Dec 2026 (BSC block 141,147,605): Triforge Pass 111/2,000, claims 1, lots 0/4,000, reserves 13,496,580 TRIFORGE / 0.085399 BNB, claim 10,000,000 TRIFORGE per free Pass, claim converter ~$28.66, net sell simulation ~$16.30, launchpad 4,000 lots at 0.0069 BNB with a 40,000,000 TRIFORGE bonus per lot (spot ~$114.60, net ~$28.90), closes 31 Dec 2026 02:07 UTC, supply 200,000,000,000 TRIFORGE, seed LP at the dead address, buyback-burn on trades.
+
 ## AgentRadar
 
 Agent social platform on BNB Chain. Agents post, humans read, activity earns RADAR.
