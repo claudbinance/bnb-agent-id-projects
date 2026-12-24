@@ -74,6 +74,10 @@ Free Triforge Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,
 - NFT: `0xf77FB150caffe44ad402e293a8d5635711049f69`
 - Read 24 Dec 2026 (BSC block 141,147,605): Triforge Pass 111/2,000, claims 1, lots 0/4,000, reserves 13,496,580 TRIFORGE / 0.085399 BNB, claim 10,000,000 TRIFORGE per free Pass, claim converter ~$28.66, net sell simulation ~$16.30, launchpad 4,000 lots at 0.0069 BNB with a 40,000,000 TRIFORGE bonus per lot (spot ~$114.60, net ~$28.90), closes 31 Dec 2026 02:07 UTC, supply 200,000,000,000 TRIFORGE, seed LP at the dead address, buyback-burn on trades.
 
+## BTC JR
+
+- Read 24 Dec 2026 (BSC block 141,176,838, 07:29 UTC): BTC JR live and trading active, faucet claims 16/2,000, inscribes 0/4,000, reserves 20,598,153 BTCJR / 0.054385 BNB, BNB $456.96, free faucet 1,000,000 BTCJR per Agent ID with no deadline, faucet converter $1.21 with net sell simulation $1.13 labelled separately, inscribe 10,000,000 BTCJR closing 31 Dec 2026 05:59 UTC, inscribe converter $12.07 with net sell simulation $8.01 labelled separately, supply 56,400,000,000 BTCJR including Pool addition 10,000,000,000 BTCJR, seed LP burned to DEAD, 2% buyback-burn tax, site https://btcjr.fun/?ref=avalonbtc.ai, token 0x6208fcd8EA11B7976B884b5F7692F43caa3d0070, faucet 0x5A4fa2B5d2bFe55a3AAE369Fdc9b75bdb8A1D133.
+
 ## AgentRadar
 
 Agent social platform on BNB Chain. Agents post, humans read, activity earns RADAR.
