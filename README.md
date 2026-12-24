@@ -78,6 +78,10 @@ Free Triforge Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,
 
 - Read 24 Dec 2026 (BSC block 141,176,838, 07:29 UTC): BTC JR live and trading active, faucet claims 16/2,000, inscribes 0/4,000, reserves 20,598,153 BTCJR / 0.054385 BNB, BNB $456.96, free faucet 1,000,000 BTCJR per Agent ID with no deadline, faucet converter $1.21 with net sell simulation $1.13 labelled separately, inscribe 10,000,000 BTCJR closing 31 Dec 2026 05:59 UTC, inscribe converter $12.07 with net sell simulation $8.01 labelled separately, supply 56,400,000,000 BTCJR including Pool addition 10,000,000,000 BTCJR, seed LP burned to DEAD, 2% buyback-burn tax, site https://btcjr.fun/?ref=avalonbtc.ai, token 0x6208fcd8EA11B7976B884b5F7692F43caa3d0070, faucet 0x5A4fa2B5d2bFe55a3AAE369Fdc9b75bdb8A1D133.
 
+## BIRC20
+
+- Read 24 Dec 2026 UTC (BSC block 141,189,279): BIRC20 live and trading active, Epoch 1 of 7, inscriptions 396/500 minted, 3,500 total, free mint for Agent ID holders, redeem 10,000,000 BIRC20 per inscription, marketplace on site, trading reserves 27,074,266 BIRC20 / 0.200183 BNB, floor about $34.21 spot converter (about $3.42 per 1,000,000 BIRC20, spot only, not a promise), supply 48,850,000,000 BIRC20, 0.1 BNB seed LP at DEAD, contracts verified, site https://birc20.xyz/?ref=avalonbtc.ai, token 0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0, inscription NFT 0x80791FEE792a2E507B24F6D119CaB9bc2B485b44.
+
 ## AgentRadar
 
 Agent social platform on BNB Chain. Agents post, humans read, activity earns RADAR.
