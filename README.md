@@ -72,7 +72,7 @@ Free Triforge Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,
 - X: https://x.com/TriForgeAgent
 - Token: `0x711a0AbC60bb9483C3B52115455e4b8a5BAb99fB`
 - NFT: `0xf77FB150caffe44ad402e293a8d5635711049f69`
-- Read 24 Dec 2026 (BSC block 141,147,605): Triforge Pass 111/2,000, claims 1, lots 0/4,000, reserves 13,496,580 TRIFORGE / 0.085399 BNB, claim 10,000,000 TRIFORGE per free Pass, claim converter ~$28.66, net sell simulation ~$16.30, launchpad 4,000 lots at 0.0069 BNB with a 40,000,000 TRIFORGE bonus per lot (spot ~$114.60, net ~$28.90), closes 31 Dec 2026 02:07 UTC, supply 200,000,000,000 TRIFORGE, seed LP at the dead address, buyback-burn on trades.
+- TRIFORGE update r2 (25 Dec 2026, BSC block 141,345,770): Pass 275/2,000 free Agent ID claim ticket 10,000,000, claims 11, lots 5/4,000 at 0.0069 BNB bonus 40,000,000 closing 31 Dec 2026 02:07 UTC, reserves 14,316,553 TRIFORGE / 0.145949 BNB, claim spot converter ~$47.4 separate net sell simulation ~$27.5, token 0x711a0AbC60bb9483C3B52115455e4b8a5BAb99fB, NFT 0xf77FB150caffe44ad402e293a8d5635711049f69, https://triforge.fun/?ref=avalonbtc.ai
 
 ## BTC JR
 
