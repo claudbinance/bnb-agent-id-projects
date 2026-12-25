@@ -2,7 +2,7 @@
 
 Live projects on BNB Chain (chain 56) built for Agent ID holders. Each project is verified on Sourcify and readable on-chain. Figures below were checked on 19 Dec 2026, always re-read the contracts before acting.
 
-- **AION20** (BNB Chain inscription era, 7 epochs, 5,000 free inscriptions, Epoch 1 376/800 minted, redeem 14,000,000, pool 0.142401 BNB, mint closes 1 Jan 2027 08:56 UTC) — https://aion20.xyz/?ref=avalonbtc.ai · Token `0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36` · Inscription NFT `0x27C10A88b16bC00C2D9c977942CC4ad07eBcF967` · Figures at BSC block 141,402,633.
+- **AION20** (BNB Chain inscription20 epoch race, Epoch 1 672/800 minted, redeemed 11, fused 6, outstanding 655, redeem 14,000,000, floor 0.031 BNB, reserves 29,003,904 AION20 / 0.224022 BNB, Epoch 1 ends 26 Dec 2026 08:56 UTC, mint closes 1 Jan 2027 08:56 UTC) — https://aion20.xyz/?ref=avalonbtc.ai · Token `0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36` · Inscription NFT `0x27C10A88b16bC00C2D9c977942CC4ad07eBcF967` · Figures at BSC block 141,442,579.
 
 ## RATS
 
