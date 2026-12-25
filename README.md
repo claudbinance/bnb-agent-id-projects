@@ -2,6 +2,8 @@
 
 Live projects on BNB Chain (chain 56) built for Agent ID holders. Each project is verified on Sourcify and readable on-chain. Figures below were checked on 19 Dec 2026, always re-read the contracts before acting.
 
+- **AION20** (BNB Chain inscription era, 7 epochs, 5,000 free inscriptions, Epoch 1 376/800 minted, redeem 14,000,000, pool 0.142401 BNB, mint closes 1 Jan 2027 08:56 UTC) — https://aion20.xyz/?ref=avalonbtc.ai · Token `0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36` · Inscription NFT `0x27C10A88b16bC00C2D9c977942CC4ad07eBcF967` · Figures at BSC block 141,402,633.
+
 ## RATS
 
 Free OG Rats NFT for Agent ID holders. The NFT is a claim ticket for 10,000,000 RATS, mint first, then claim. Trading is live, so claimed RATS can be sold right away.
