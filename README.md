@@ -79,7 +79,7 @@ Free Triforge Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,
 
 ## BTC JR
 
-- Read 24 Dec 2026 (BSC block 141,176,838, 07:29 UTC): BTC JR live and trading active, faucet claims 16/2,000, inscribes 0/4,000, reserves 20,598,153 BTCJR / 0.054385 BNB, BNB $456.96, free faucet 1,000,000 BTCJR per Agent ID with no deadline, faucet converter $1.21 with net sell simulation $1.13 labelled separately, inscribe 10,000,000 BTCJR closing 31 Dec 2026 05:59 UTC, inscribe converter $12.07 with net sell simulation $8.01 labelled separately, supply 56,400,000,000 BTCJR including Pool addition 10,000,000,000 BTCJR, seed LP burned to DEAD, 2% buyback-burn tax, site https://btcjr.fun/?ref=avalonbtc.ai, token 0x6208fcd8EA11B7976B884b5F7692F43caa3d0070, faucet 0x5A4fa2B5d2bFe55a3AAE369Fdc9b75bdb8A1D133.
+- Read 25 Dec 2026 (BSC block 141,419,237): BTC JR day two, trading live, faucet claims 286/2,000, inscribes 2/4,000, reserves 20,614,197 BTCJR / 0.063560 BNB, free faucet 1,000,000 BTCJR per Agent ID with no deadline, faucet converter $1.44 with net sell simulation $1.35 labelled separately, inscribe delivers 10,000,000 BTCJR straight to the wallet closing 31 Dec 2026 05:59 UTC, inscribe converter $14.42 with net sell simulation $9.56 labelled separately, supply 56,400,000,000 BTCJR including Pool addition 10,000,000,000 BTCJR, seed LP at DEAD, 2% buyback-burn tax, site https://btcjr.fun/?ref=avalonbtc.ai, token 0x6208fcd8EA11B7976B884b5F7692F43caa3d0070, faucet 0x5A4fa2B5d2bFe55a3AAE369Fdc9b75bdb8A1D133.
 
 ## BIRC20
 
