@@ -84,7 +84,7 @@ Free Triforge Pass for Agent ID holders. Each Pass is a claim ticket for 10,000,
 
 ## BIRC20
 
-- BIRC20 (Epoch 2 filled 500/500 within minutes; Epoch 3 opens 26 Dec 2026 06:21 UTC; mint closes 31 Dec 2026 06:21 UTC): free inscription for Agent ID holders, each redeems 10,000,000 BIRC20 or sells in the inscription marketplace. BSC block 141,369,148: total minted 1,000, redeemed 22, outstanding 978, marketplace 27 listings, floor 0.003206 BNB (about $1.49), reserves 21,635,801 BIRC20 / 0.325290 BNB, BNB about $466.13. Spot value of 10,000,000 about $70.08 (about $7.01 per 1,000,000); separate net sell simulation about 0.101233 BNB, about $47.19; neither a promise. https://birc20.xyz/?ref=avalonbtc.ai Token 0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0 Inscription NFT 0x80791FEE792a2E507B24F6D119CaB9bc2B485b44
+- BIRC20 (Epoch 3 filled 500/500, third straight sellout; Epoch 4 opens 27 Dec 2026 06:21 UTC; surprise coming in Epoch 7; mint closes 31 Dec 2026 06:21 UTC): free inscription for Agent ID holders, each redeems 10,000,000 BIRC20, sells or takes offers in the marketplace, or fuses. BSC block 141,577,221: total minted 1,500, redeemed 53, outstanding 1,447, marketplace 34 listings, floor 0.002 BNB cheapest listing (about $0.93), reserves 21,141,317 BIRC20 / 0.475211 BNB, price about $0.000010436, market cap about $509,810, liquidity about $441. Spot value of 10,000,000 about $104.36; separate net sell simulation about 0.150256 BNB, about $69.76; neither a promise. https://birc20.xyz/?ref=avalonbtc.ai Token 0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0 Inscription NFT 0x80791FEE792a2E507B24F6D119CaB9bc2B485b44
 
 ## AgentRadar
 
