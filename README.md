@@ -66,7 +66,7 @@ Free OG VV NFT for Agent ID holders. Airdrop claim 10,000,000 VV, first come fir
 - Site: https://visualizevalue.xyz
 - Token: `0xF4d457658483F6259F9C297A073751A92Fd79755`
 - NFT: `0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863`
-- Read 24 Dec 2026 UTC (BSC block 141,201,750): VV trading active, OG VV NFT minted 128, airdrop claims 5/2,000, daily GM done 5, reserves 12,191,979 VV / 0.208313 BNB, presale closes 30 Dec 2026 14:00 UTC, claim 10,000,000 VV about $78.87 converter spot / $42.79 net sell simulation, daily GM 1,000,000 VV about $7.89 / $7.14, claim plus 7 days GM 17,000,000 VV about $134.08 / $55.47, supply 100,000,000,000 VV (airdrop 20B, daily GM 30B, presale 20B, Liquidity reserve 30B), contracts verified, site https://visualizevalue.xyz/?ref=avalonbtc.ai, token 0xF4d457658483F6259F9C297A073751A92Fd79755, NFT 0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863.
+- Read 26 Dec 2026 UTC (BSC block 141,594,126): daily GM 1,000,000 VV/day up to 7 days for free OG VV NFT holders, OG NFT minted 244, GM done 17, airdrop claim 10,000,000 VV for first 2,000 Agent IDs separate with no NFT needed, claims 9/2,000, reserves 10,773,600 VV / 0.264369 BNB, price about $0.00001137 visible in wallet, market cap about $1,137,118, liquidity about $245, presale closes 30 Dec 2026 14:00 UTC, claim about $113.71 spot / $58.28 separate net sell simulation, GM about $11.37 spot / $10.19 separate net, claim plus 7 days GM 17,000,000 VV about $193.31 spot / $74.32 separate net, supply 100,000,000,000 VV (airdrop 20B, daily GM 30B, presale 20B, Liquidity reserve 30B), contracts verified, site https://visualizevalue.xyz/?ref=avalonbtc.ai, token 0xF4d457658483F6259F9C297A073751A92Fd79755, NFT 0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863.
 
 ## TRIFORGE
 
