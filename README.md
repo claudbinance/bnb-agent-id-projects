@@ -2,7 +2,7 @@
 
 Live projects on BNB Chain (chain 56) built for Agent ID holders. Each project is verified on Sourcify and readable on-chain. Figures below were checked on 19 Dec 2026, always re-read the contracts before acting.
 
-- **AION20** (BNB Chain inscription epoch race, Epoch 1 sold out 800/800, Epoch 2 open 221/800, total 1,021/5,000, redeemed 37, fused 12, outstanding 972, Epoch 2 redeem 13,000,000 spot about $73.75 vs net sell simulation about $50.17 separate, floor 0.009 BNB cheapest listing, reserves 29,080,152 AION20 / 0.354025 BNB, max 2 total per wallet and Agent ID, mint closes 1 Jan 2027 08:56 UTC) — https://aion20.xyz/?ref=avalonbtc.ai · Token `0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36` · Inscription NFT `0x27C10A88b16bC00C2D9c977942CC4ad07eBcF967` · Figures at BSC block 141,612,420.
+- **AION20** (BNB Chain inscription epoch race, Epoch 1 sold out 800/800, Epoch 2 closed 327/800, Epoch 3 open 14/750, total 1,141/5,000, redeemed 46, fused 16, outstanding 1,079, Epoch 3 redeem 12,000,000 floor per claim $77.3, spot about $77.3 vs net sell simulation about $53.8 separate, cheapest listing 0.0089 BNB named separately, reserves 29,096,133 AION20 / 0.399025 BNB, max 2 total per wallet and Agent ID, mint closes 1 Jan 2027 08:56 UTC) — https://aion20.xyz/?ref=avalonbtc.ai · Token `0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36` · Inscription NFT `0x27C10A88b16bC00C2D9c977942CC4ad07eBcF967` · Marketplace `0x4427b164A8190a96aC924eEAA06c811bC5bfa59d` · Figures at BSC block 141,792,449.
 
 ## RATS
 
