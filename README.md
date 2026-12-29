@@ -66,7 +66,7 @@ Free OG VV NFT for Agent ID holders. Airdrop claim 10,000,000 VV, first come fir
 - Site: https://visualizevalue.xyz
 - Token: `0xF4d457658483F6259F9C297A073751A92Fd79755`
 - NFT: `0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863`
-- **VV (Visualize Value)** — visualizevalue.xyz — free OG NFT is the daily GM ticket (1,000,000 VV/day up to 7 days, $23.29/day spot); separate airdrop claim 10,000,000 VV for first 2,000 Agent IDs, no NFT needed, floor per claim $232.90 spot; combined 17,000,000 VV. OG 400/10,000, claims 18/2,000, GM 44, reserves 0.413906 BNB, presale closes 30 Dec 2026 14:00 UTC. Token `0xF4d457658483F6259F9C297A073751A92Fd79755`, NFT `0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863`. Block 142,084,029. https://visualizevalue.xyz/?ref=avalonsol.ai
+- **VV (Visualize Value)** — visualizevalue.xyz — presale closes 30 Dec 2026 14:00 UTC; airdrop claim 10,000,000 VV for first 2,000 Agent IDs, no NFT needed; free OG NFT daily GM 1,000,000 VV x7; combined 17,000,000 VV. OG 428, claims 21, GM 48. Chart $229.70/claim vs net sim ~$103.77 thin pool; upcoming +3 BNB pool addition from private sell proceeds, chart meets sell value. Token `0xF4d457658483F6259F9C297A073751A92Fd79755`, NFT `0xA468e38F7Cc6C92c5672B5b6C5f24e62b9078863`. Block 142,193,898. https://visualizevalue.xyz/?ref=avalonsol.ai
 
 ## TRIFORGE
 
