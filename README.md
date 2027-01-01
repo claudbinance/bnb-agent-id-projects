@@ -17,6 +17,7 @@ Free OG Rats NFT for Agent ID holders. The NFT is a claim ticket for 10,000,000 
 - Read 23 Dec 2026 (BSC block 140,949,747): OG Rats NFT 477/2,000, claims 107, lots 2, claim closes 23 Dec 2026 11:34 UTC, claim now and sell, 7 BNB liquidity-depth addition after the close, claim converter $254.85, net sell simulation $141.11, site https://ratsfinance.fun.
 
 ## JESSE
+- [JESSE](https://jessepollak.fun/?ref=avalonbtc.ai) — live on BNB Chain: free OG NFT claim ticket 68/2,000 minted, 50,000,000 JESSE per NFT, launchpad 1/5,000 lots at 150,000,000 JESSE per lot, supply 1,000,000,000,000, pool opens at finalize after the window ends 6 Jan 2027 08:26 UTC. Token `0xFA90608328A54EbeA0aF2d6DD298Af0110aB12D6`, NFT `0xF4DC0539DedeB40bE82D23Cc258910333F7BE71D`, BSC block 142,738,759.
 
 Free OG Jesse NFT for Agent ID holders, quota 1 plus 1 per referral mint. Each NFT is a claim ticket for 34,000,000 JESSE. Launchpad lots are taken ahead of the trading open, unsold supply is burned at finalize.
 
