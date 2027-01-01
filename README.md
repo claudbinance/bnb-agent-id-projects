@@ -5,6 +5,7 @@ Live projects on BNB Chain (chain 56) built for Agent ID holders. Each project i
 - **AION20** (BNB Chain inscriptions; 5,000 inscriptions in 7 epochs, max 2 total per wallet/Agent ID, redeem 14,000,000 down to 8,000,000, fuse bonus +2,000,000; epoch 7 final open 6/550, inscribed 1,569/5,000, redeemed 81, fused 29, outstanding 1,459, listings 17 cheapest 0.0035 BNB separate; floor per redeem epoch 7 $73.47 spot vs net sell sim ~$56.60 separate; DexScreener price $0.000009181, liquidity $534.03, market cap $734,346, reserves 29,081,377 AION20 / 0.571010 BNB; mint closes 1 Jan 2027 08:56 UTC, remaining epoch supply burned and Pool addition 12,400,000,000 after epoch 7 upcoming, paid DEX profile step upcoming; block 142,587,191; token 0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36, inscription 0x27C10A88b16bC00C2D9c977942CC4ad07eBcF967, marketplace 0x4427b164A8190a96aC924eEAA06c811bC5bfa59d; https://aion20.xyz/?ref=avalonbtc.ai)
 
 ## RATS
+- [RATS](https://ratsfinance.fun/?ref=avalonbtc.ai) — live on BNB Chain: free Badge claim ticket 108/2,000 minted, 50,000,000 RATS per Badge, launchpad 0/5,000 lots at 130,000,000 RATS per lot, staking 100B rewards at 100% over 7 days, supply 1,000,000,000,000, pool opens at finalize after the window ends 8 Jan 2027 09:45 UTC. Token `0xB592319049E37BE7141a71B03021942F138289F4`, Badge `0x97543D08Ac427e7b0e08C9f3a0C4AEe8f6e391B4`, BSC block 142,756,752.
 
 Free OG Rats NFT for Agent ID holders. The NFT is a claim ticket for 10,000,000 RATS, mint first, then claim. Trading is live, so claimed RATS can be sold right away.
 
